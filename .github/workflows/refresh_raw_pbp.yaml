@@ -1,7 +1,7 @@
+# Started by guga31bb's crontab via workflow_dispatch, in New York time
+# (schedule: https://status.nflverse.com/#schedule). A GitHub schedule here
+# would run every update twice.
 on:
-  schedule:
-    # Runs at 02:07 UTC on Wednesday from September through February
-    - cron:  '7 2 * 1,2,9-12 3'
   workflow_dispatch:
     inputs:
       games_to_refresh:
