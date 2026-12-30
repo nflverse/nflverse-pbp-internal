@@ -7,7 +7,7 @@ on:
       games_to_refresh:
         description: 'Number of latest games to refresh'
         required: false
-        default: 16
+        default: 32
         type: number
 
 name: REFRESH-RAW-PBP
@@ -21,7 +21,7 @@ jobs:
     permissions:
       contents: read
     env:
-      _REFRESH_N_LATEST_GAMES_: ${{ inputs.games_to_refresh || '16' }}
+      _REFRESH_N_LATEST_GAMES_: ${{ inputs.games_to_refresh || '32' }}
     steps:
       # read-only, for installing the private nflapi package
       - id: read-token
